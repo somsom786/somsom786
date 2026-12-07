@@ -23,6 +23,12 @@ These are controlled local measurements on a single RTX 4070, with model-, engin
 - **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** — Windows systems diagnostics with NTFS storage exploration, process and memory telemetry, SQLite history and CSV export.
 - **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** — Python/SQLite tool authorization gateway. Seven synthetic scenarios passed; six out-of-policy proposals produced zero unauthorized effects; 22 automated tests.
 
+## Financial research & blockchain intelligence
+
+- [Wallet-drainer ecosystem analysis](research/wallet-drainer-analysis.md) — historical fraud-intelligence research, reported losses, cross-chain incident classification and evidentiary limits.
+- [Ethereum fee expenditure analysis](research/ethereum-fee-expenditure.md) — historical network economics, 15 expenditure categories and concentration calculations.
+- [Research portfolio index](research/README.md) — methodology, source trail and scope.
+
 ## Technical focus
 
 LLM serving · llama.cpp · GPU memory placement · speculative decoding · benchmark methodology · Python · TypeScript · Rust/Tauri · SQLite · Git · automated verification · agent authorization
