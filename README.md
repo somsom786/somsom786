@@ -25,9 +25,12 @@ These are controlled local measurements on a single RTX 4070, with model-, engin
 
 ## Financial research & blockchain intelligence
 
-- [Wallet-drainer ecosystem analysis](research/wallet-drainer-analysis.md) — historical fraud-intelligence research, reported losses, cross-chain incident classification and evidentiary limits.
-- [Ethereum fee expenditure analysis](research/ethereum-fee-expenditure.md) — historical network economics, 15 expenditure categories and concentration calculations.
-- [Research portfolio index](research/README.md) — methodology, source trail and scope.
+**5 approved Arkham Intelligence bounties · 4.9K ARKM in total bounty earnings**
+
+- [Find the Scammers — original 5-page investigation (PDF)](research/reports/find-the-scammers-2023.pdf) — approved bounty, 978.53 ARKM.
+- [Track the Scammers — original 5-page investigation (PDF)](research/reports/track-the-scammers-2023.pdf) — approved bounty, 978.53 ARKM.
+- [Gas Guzzler — historical Ethereum expenditure study (PDF)](research/reports/gas-guzzler-2023.pdf) — approved bounty, 969.26 ARKM.
+- [Complete research portfolio and approval evidence](research/README.md).
 
 ## Technical focus
 
