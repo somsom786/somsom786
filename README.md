@@ -1,10 +1,19 @@
-# AI Infrastructure · GPU Inference · Software Systems
+# Rayn Hasan
 
-I build and evaluate AI infrastructure, local inference systems and developer tooling, with a focus on measurable performance, reproducible experiments and practical engineering.
+I build local AI and systems tools, then publish the measurements that show where they work and where they break.
 
-**Founder — [Inference Audit Labs](https://somsom786.github.io/inference-audit/)**
+**Founder, [Inference Audit Labs](https://somsom786.github.io/inference-audit/)**
 
 [Research portfolio](https://somsom786.github.io/inference-audit/) · [Technical reports](https://github.com/somsom786/inference-audit) · [LinkedIn](https://www.linkedin.com/in/rayn-hasan/)
+
+**Start here:** With Qwen3-8B on one RTX 4070, four slots cut p95 time to first token but finished **284–293 of 345** offered requests correctly and on time. Two slots finished **315–317**. That is a result for the tested mixed workload, not a rule about concurrency. [See the measured comparison](https://github.com/somsom786/inference-audit/blob/main/docs/publication/CLAIMS_LEDGER.md#p4-goodput).
+
+## Selected engineering projects
+
+- **[Inference Audit Labs](https://github.com/somsom786/inference-audit)** — Open-source benchmarking CLI, GPU telemetry, workload-qualified capacity measurement, offline evidence verification and HTML audit reports. Experimental vLLM observability.
+- **[FORGE](https://github.com/somsom786/forge)** — Tauri/Rust/React/Node developer workbench with isolated Git worktrees, human tool approvals, revision-bound checks and proof packs. Published results: 52 Node, 295 Rust and 100 UI tests passed.
+- **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** — Windows systems diagnostics with NTFS storage exploration, process and memory telemetry, SQLite history and CSV export.
+- **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** — Python/SQLite tool authorization gateway. Seven synthetic scenarios passed; six out-of-policy proposals produced zero unauthorized effects; 22 automated tests.
 
 ## Inference optimization — measured results
 
@@ -15,13 +24,6 @@ I build and evaluate AI infrastructure, local inference systems and developer to
 | Qwen3-8B mixed-load audit | Identified a configuration with **+57.7% burst throughput** but reduced deadline-qualified useful work | [Claims ledger](https://github.com/somsom786/inference-audit/blob/main/docs/publication/CLAIMS_LEDGER.md) |
 
 These are controlled local measurements on a single RTX 4070, with model-, engine- and workload-specific qualification. See the reports for baselines, negative results and reproducibility.
-
-## Selected engineering projects
-
-- **[Inference Audit Labs](https://github.com/somsom786/inference-audit)** — Open-source benchmarking CLI, GPU telemetry, workload-qualified capacity measurement, offline evidence verification and HTML audit reports. Experimental vLLM observability.
-- **[FORGE](https://github.com/somsom786/forge)** — Tauri/Rust/React/Node developer workbench with isolated Git worktrees, human tool approvals, revision-bound checks and proof packs. Published results: 52 Node, 295 Rust and 100 UI tests passed.
-- **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** — Windows systems diagnostics with NTFS storage exploration, process and memory telemetry, SQLite history and CSV export.
-- **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** — Python/SQLite tool authorization gateway. Seven synthetic scenarios passed; six out-of-policy proposals produced zero unauthorized effects; 22 automated tests.
 
 ## Financial research & blockchain intelligence
 
