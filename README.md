@@ -1,10 +1,8 @@
-# Rayn Hasan
+# somsom786
 
 I build local AI and systems tools, then publish the measurements that show where they work and where they break.
 
-**Founder, [Inference Audit Labs](https://somsom786.github.io/inference-audit/)**
-
-[Research portfolio](https://somsom786.github.io/inference-audit/) · [Technical reports](https://github.com/somsom786/inference-audit) · [LinkedIn](https://www.linkedin.com/in/rayn-hasan/)
+**Building [Inference Audit Labs](https://github.com/somsom786/inference-audit)**
 
 **Start here:** With Qwen3-8B on one RTX 4070, four slots cut p95 time to first token but finished **284–293 of 345** offered requests correctly and on time. Two slots finished **315–317**. That is a result for the tested mixed workload, not a rule about concurrency. [See the measured comparison](https://github.com/somsom786/inference-audit/blob/main/docs/publication/CLAIMS_LEDGER.md#p4-goodput).
 
