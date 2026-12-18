@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164">
+<title>Field notes</title>
+<desc>Monochrome terminal label with thin contour lines. Decorative, not a plot.</desc>
+<defs><clipPath id="frame"><rect x="1" y="1" width="958" height="162" rx="8"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="959" height="163" rx="9" fill="#111314" stroke="#424646"/>
+<g clip-path="url(#frame)" fill="none" stroke="#899092" stroke-width="1">
+<path d="M433 113.0 C 520 112.0 556 89.0 624 87.0 S 748 107.3 833 73.5 Q 886 54.5 960 57.9" opacity="0.22"/>
+<path d="M433 119.4 C 520 115.2 556 92.2 624 90.2 S 748 114.8 833 78.3 Q 886 59.3 960 64.0" opacity="0.27"/>
+<path d="M433 125.8 C 520 118.4 556 95.4 624 93.4 S 748 122.3 833 83.1 Q 886 64.1 960 70.1" opacity="0.32"/>
+<path d="M433 132.2 C 520 121.6 556 98.6 624 96.6 S 748 129.7 833 87.9 Q 886 68.9 960 76.1" opacity="0.36"/>
+<path d="M433 138.6 C 520 124.8 556 101.8 624 99.8 S 748 137.2 833 92.7 Q 886 73.7 960 82.2" opacity="0.41"/>
+<path d="M433 145.0 C 520 128.0 556 105.0 624 103.0 S 748 144.7 833 97.5 Q 886 78.5 960 88.3" opacity="0.46"/>
+<path d="M433 151.4 C 520 131.2 556 108.2 624 106.2 S 748 152.1 833 102.3 Q 886 83.3 960 94.4" opacity="0.51"/>
+<path d="M433 157.8 C 520 134.4 556 111.4 624 109.4 S 748 159.6 833 107.1 Q 886 88.1 960 100.5" opacity="0.56"/>
+<path d="M433 164.2 C 520 137.6 556 114.6 624 112.6 S 748 167.1 833 111.9 Q 886 92.9 960 106.5" opacity="0.60"/>
+<path d="M433 170.6 C 520 140.8 556 117.8 624 115.8 S 748 174.5 833 116.7 Q 886 97.7 960 112.6" opacity="0.65"/>
+<path d="M428 125 H960" opacity=".19"/>
+</g>
+<g font-family="ui-monospace,Consolas,Liberation Mono,monospace">
+<text x="32" y="47" fill="#aeb4b6" font-size="16" letter-spacing="3">SOMSOM786</text>
+<text x="29" y="93" fill="#f3f4f4" font-size="40" font-weight="600" letter-spacing="-2">Field notes</text>
+<text x="33" y="125" fill="#b9bfc1" font-size="17">local inference / systems tools</text>
+</g>
+<path d="M32 142h42" stroke="#b9bfc1" stroke-width="1" opacity=".65"/>
+</svg>
