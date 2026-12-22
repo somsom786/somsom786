@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164">
 <title>Field notes</title>
-<desc>Monochrome terminal label with thin contour lines. Decorative, not a plot.</desc>
+<desc>An amber sun above desert contour lines.</desc>
 <defs><clipPath id="frame"><rect x="1" y="1" width="958" height="162" rx="8"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="959" height="163" rx="9" fill="#111314" stroke="#424646"/>
-<g clip-path="url(#frame)" fill="none" stroke="#899092" stroke-width="1">
+<rect x="0.5" y="0.5" width="959" height="163" rx="9" fill="#151513" stroke="#363631"/>
+<g clip-path="url(#frame)" fill="none" stroke="#e9af71" stroke-width="1">
+<circle cx="766" cy="64" r="39" fill="#e9af71" stroke="none"/>
+<path d="M433 113 C520 112 556 89 624 87 S748 107.3 833 73.5 Q886 54.5 960 57.9 V164 H433Z" fill="#151513" stroke="none"/>
 <path d="M433 113.0 C 520 112.0 556 89.0 624 87.0 S 748 107.3 833 73.5 Q 886 54.5 960 57.9" opacity="0.22"/>
 <path d="M433 119.4 C 520 115.2 556 92.2 624 90.2 S 748 114.8 833 78.3 Q 886 59.3 960 64.0" opacity="0.27"/>
 <path d="M433 125.8 C 520 118.4 556 95.4 624 93.4 S 748 122.3 833 83.1 Q 886 64.1 960 70.1" opacity="0.32"/>
@@ -17,9 +19,9 @@
 <path d="M428 125 H960" opacity=".19"/>
 </g>
 <g font-family="ui-monospace,Consolas,Liberation Mono,monospace">
-<text x="32" y="47" fill="#aeb4b6" font-size="16" letter-spacing="3">SOMSOM786</text>
-<text x="29" y="93" fill="#f3f4f4" font-size="40" font-weight="600" letter-spacing="-2">Field notes</text>
-<text x="33" y="125" fill="#b9bfc1" font-size="17">local inference / systems tools</text>
+<text x="32" y="47" fill="#e9af71" font-size="16" letter-spacing="3">SOMSOM786</text>
+<text x="29" y="93" fill="#f1eee5" font-size="40" font-weight="600" letter-spacing="-2">Field notes</text>
+<text x="33" y="125" fill="#d3d0c8" font-size="17">local inference / systems tools</text>
 </g>
 <path d="M32 142h42" stroke="#b9bfc1" stroke-width="1" opacity=".65"/>
 </svg>
