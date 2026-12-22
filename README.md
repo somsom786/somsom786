@@ -1,24 +1,18 @@
 ![Field notes by somsom786](assets/field-notes.svg)
 
-# somsom786
-
-I build local AI and systems tools, then write down what the tests actually showed. If the result contradicts the idea, it goes in the notebook too.
-
-[Notebook](https://somsom786.pages.dev/) · [First token isn't finish](https://somsom786.pages.dev/writing/first-token-isnt-finish/)
+On one RTX 4070, four slots answered sooner. Two finished **315–317 of 345** requests correctly and on time, versus **284–293** with four. The result applies to that workload. [Replay the comparison](https://somsom786.pages.dev/writing/first-token-isnt-finish/#bench-title) · [Read the replication notes](https://github.com/somsom786/inference-audit/blob/f48d49aa1574acaa45dffc52e944b6aa95d866c5/validation/INDEPENDENT_REPLICATION.md)
 
 ## Selected work
 
-- **[Inference Audit Labs](https://github.com/somsom786/inference-audit)** — Measure how much correct work a local model can finish on time.
-- **[FORGE](https://github.com/somsom786/forge)** — Review coding-agent changes and keep checks tied to the revision you approve.
-- **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** — Find what fills a Windows drive and look back at what changed.
-- **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** — Test which customer records an assistant can read or change.
+- **[Inference Audit Labs](https://github.com/somsom786/inference-audit)** measures what local models get right and finish on time.
+- **[FORGE](https://github.com/somsom786/forge#verification)** records the checks for the Git revision you approve. A Windows walkthrough shows the review, check and merge.
+- **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** shows where Windows disk scans lose coverage. [Read about the 1.61 TB vs. 1.67 TB gap](https://somsom786.pages.dev/writing/disk-coverage/).
+- **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** checks permissions and retries in a fictional support inbox. [See the seven recorded cases](https://github.com/somsom786/agentic-ai-security-lab/blob/main/docs/evidence/evaluation.json).
 
-> **A note from the bench.** One local Qwen3-8B setup started answers sooner but completed fewer correct requests on time. [Read the measured comparison](https://github.com/somsom786/inference-audit/blob/main/docs/publication/CLAIMS_LEDGER.md#p4-goodput).
+[Notebook](https://somsom786.pages.dev/) · [Graph-coloring handoff](https://somsom786.pages.dev/writing/axiom-handoff/) · [Ten-game chess experiment](https://somsom786.pages.dev/writing/ego-ten-games/)
 
 <details>
 <summary>Benchmarks, project evidence, and implementation notes</summary>
-
-**From the notebook: faster first token, fewer jobs done.** With Qwen3-8B on one RTX 4070, four slots cut p95 time to first token but finished **284–293 of 345** offered requests correctly and on time. Two slots finished **315–317**. That is a result for the tested mixed workload, not a rule about concurrency. [See the measured comparison](https://github.com/somsom786/inference-audit/blob/main/docs/publication/CLAIMS_LEDGER.md#p4-goodput).
 
 ## Inference optimization — measured results
 
