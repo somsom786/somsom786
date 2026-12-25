@@ -8,6 +8,7 @@ On one RTX 4070, four slots answered sooner. Two finished **315–317 of 345** r
 - **[FORGE](https://github.com/somsom786/forge#verification)** records the checks for the Git revision you approve. A Windows walkthrough shows the review, check and merge.
 - **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** shows where Windows disk scans lose coverage. [Read about the 1.61 TB vs. 1.67 TB gap](https://somsom786.pages.dev/writing/disk-coverage/).
 - **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** checks permissions and retries in a fictional support inbox. [See the seven recorded cases](https://github.com/somsom786/agentic-ai-security-lab/blob/main/docs/evidence/evaluation.json).
+- **[CloudBrowser](https://github.com/somsom786/cloud-browser)** — custom Chromium browser for trading memecoins with split-view workspaces and token-risk/scam protection ([cloudbrowser.fun](https://cloudbrowser.fun)).
 
 [Notebook](https://somsom786.pages.dev/) · [Graph-coloring handoff](https://somsom786.pages.dev/writing/axiom-handoff/) · [Ten-game chess experiment](https://somsom786.pages.dev/writing/ego-ten-games/)
 
@@ -30,6 +31,7 @@ These are controlled local measurements on a single RTX 4070, with model-, engin
 - **[FORGE](https://github.com/somsom786/forge)** — Tauri/Rust/React/Node developer workbench with isolated Git worktrees, human tool approvals, revision-bound checks and proof packs. Published results: 52 Node, 295 Rust and 100 UI tests passed.
 - **[PULSE](https://github.com/somsom786/pulse-windows-monitor)** — Windows systems diagnostics with NTFS storage exploration, process and memory telemetry, SQLite history and CSV export.
 - **[Agentic AI Security Lab](https://github.com/somsom786/agentic-ai-security-lab)** — Python/SQLite tool authorization gateway. Seven synthetic scenarios passed; six out-of-policy proposals produced zero unauthorized effects; 22 automated tests.
+- **[CloudBrowser](https://github.com/somsom786/cloud-browser)** — Custom Chromium browser (`MPL-2.0`, built with `Bb`) for trading memecoins, with split-view workspaces and scam/token-risk checks ([cloudbrowser.fun](https://cloudbrowser.fun)).
 
 ## Technical focus
 
